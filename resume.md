@@ -63,6 +63,10 @@ TypeScript, Bun, React, Git worktrees | github.com/judgemavi/orca
 An open-source money app that imports bank statements, learns merchants and spending patterns from each review, and keeps every account reconciled to its bank. Imports and bucket moves are reversible; each API route is also an MCP tool, with AI writes off by default.
 TypeScript, Bun, Hono, React, Drizzle, MCP | github.com/judgemavi/num
 
+### Don't feed the sun | Browser physics game | Live
+A planet-merging game with a custom physics simulation and no game engine. Players discover and name procedurally generated planets; the server recounts each run's score for the leaderboard.
+TypeScript, Canvas, Hono, Cloudflare Workers, D1 | dontfeedthesun.com
+
 ### Tiny Bits | React component libraries | Deprecated
 Created accessible, composable dialog and popover components built on native browser APIs, using TypeScript with zero dependencies.
 github.com/judgemavi/tiny-bits

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" fill="none" stroke="#191919" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Planets in orbit, a hungry sun</title><desc>A small planet is launched along a dashed path into orbit around a sun with a face. Two matching planets touch and merge, and a ringed planet circles the outer orbit.</desc>
+  <path d="M18 31h384M18 219h384M210 12v224" stroke-dasharray="3 6" stroke-opacity=".25"/>
+  <ellipse cx="228" cy="125" rx="82" ry="54"/>
+  <ellipse cx="228" cy="125" rx="146" ry="88"/>
+  <path d="m228 85 8 12 13-7 2 15 15 2-7 13 12 8-12 8 7 13-15 2-2 15-13-7-8 12-8-12-13 7-2-15-15-2 7-13-12-8 12-8-7-13 15-2 2-15 13 7z" fill="#e4ff00"/>
+  <circle cx="228" cy="128" r="24" fill="#e4ff00"/>
+  <path d="m214 116 9 4m19-4-9 4"/>
+  <g fill="#191919" stroke="none"><circle cx="220" cy="125" r="2.5"/><circle cx="236" cy="125" r="2.5"/></g>
+  <path d="M216 133h24q-3 11-12 11t-12-11z" fill="#ededeb"/><path d="m220 133 3 4 3-4m4 0 3 4 3-4"/>
+  <g fill="#ff2bd6"><circle cx="297" cy="54" r="13"/><circle cx="321" cy="64" r="13"/></g>
+  <path d="m313 35 3-9m8 14 7-7m5 15 9-3"/>
+  <circle cx="153" cy="201" r="17" fill="#ededeb"/><path d="M138 194h30m-32 8h34"/><path d="M137 206c-9 5-12 9-10 11 4 4 21-3 35-11s22-16 19-19c-2-2-7-1-13 2"/>
+  <circle cx="306" cy="140" r="9" fill="#ededeb"/><circle cx="303" cy="138" r="1.5"/><circle cx="309" cy="143" r="1.5"/>
+  <circle cx="42" cy="176" r="11" fill="#ededeb"/><circle cx="39" cy="173" r="2"/><circle cx="46" cy="179" r="1.5"/>
+  <path d="M55 165Q82 134 88 96" stroke-dasharray="4 5"/><path d="m82 102 7-8 4 10"/>
+</svg>
